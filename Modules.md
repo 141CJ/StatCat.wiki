@@ -1,3 +1,9 @@
+
+These are the variables which can be used in the output array in your config.
+
+For example, 
+```output = [ "{desktop}" ]``` will print the name of your current desktop environment or window manager.
+
 ### Available Variables for the Output Array:
 
 - **{os}**: Prints your OS/Linux distribution
