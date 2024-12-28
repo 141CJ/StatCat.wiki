@@ -19,3 +19,6 @@ For example,
 - **{free_mem_kb}, {free_mem_mb}, {free_mem_gb}**: Prints the amount of unused memory in either KB, MB, or GB
 - **{used_mem_kb}, {used_mem_mb}, {used_mem_gb}**: Prints the amount of used memory in either KB, MB, or GB
 - **{total_mem_kb}, {total_mem_mb}, {total_mem_gb}**: Prints the total amount of memory in either KB, MB, or GB
+- **{total_storage}, {free_storage}, {used_storage}**: Prints your free, total, and/or used storage in GB
+- **{ip}**: Prints your local IP
+- **{package_manager}**: Prints your package manager
